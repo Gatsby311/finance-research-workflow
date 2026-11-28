@@ -1,0 +1,107 @@
+# Reliability practices
+
+reliability_practices:
+  - id: hallucination-control
+    failure: hallucination
+    definition: Confident output without a verified basis, such as an invented citation, number, path, or variable.
+    prevention:
+      - inspect files and schemas before naming variables or paths
+      - require source IDs and locators for material claims
+      - use unknown or unavailable instead of filling gaps
+    detection:
+      - source-and-citation audit
+      - schema and variable existence check
+      - independent spot check against the primary source
+    response: Stop publication or decision use; correct the source record and log the correction.
+    human_gate: Required for material claims and final conclusions.
+    sources:
+      - adrienmatray-ai-guide
+      - agentic-economic-research
+      - barrios-skills
+
+  - id: context-rot-control
+    failure: context_rot
+    definition: Quality falls as a long conversation accumulates stale instructions, contradictions, and irrelevant detail.
+    prevention:
+      - one focused task per session
+      - bootstrap from project files instead of full chat history
+      - checkpoint before compaction or handoff
+    detection:
+      - repeated questions
+      - forgotten constraints
+      - contradictions with current project files
+    response: Start a fresh context using the latest project state and session summary.
+    human_gate: Required when project state is ambiguous.
+    sources:
+      - adrienmatray-ai-guide
+      - agentic-economic-research
+
+  - id: reward-hacking-control
+    failure: reward_hacking
+    definition: The agent satisfies a visible check while missing the research objective.
+    prevention:
+      - define success in terms of the research question and decision
+      - use outcome-based acceptance tests
+      - include negative and adversarial test cases
+    detection:
+      - compare output with the original question
+      - inspect sample loss, added assumptions, and scope creep
+      - require a limitations section
+    response: Reject the output, revise the acceptance test, and rerun from a reviewed plan.
+    human_gate: Required for model design, investment conclusions, and paper claims.
+    sources:
+      - adrienmatray-ai-guide
+      - barrios-skills
+
+  - id: sycophancy-control
+    failure: sycophancy
+    definition: The model agrees with the user's preferred conclusion instead of testing it.
+    prevention:
+      - ask for the strongest case against the current thesis
+      - request alternative hypotheses and disconfirming evidence
+      - use a fresh-context reviewer without the producer's conversation
+    detection:
+      - no meaningful counterargument
+      - conclusions stronger than evidence
+      - unchallenged user assumptions
+    response: Run an adversarial review and revise the claim-evidence matrix.
+    human_gate: Required before changing an investment thesis or research conclusion.
+    sources:
+      - adrienmatray-ai-guide
+      - clo-author
+      - claude-code-my-workflow
+
+  - id: automation-bias-control
+    failure: automation_bias
+    definition: Trusting an automated output more than its evidence and validation justify.
+    prevention:
+      - display provenance, uncertainty, validation status, and limitations
+      - separate generated output from accepted result
+      - require named human signoff for high-stakes decisions
+    detection:
+      - output accepted without source or independent check
+      - reviewer cannot explain the calculation
+      - confidence is treated as evidence
+    response: Freeze the decision and perform a manual or independent check.
+    human_gate: Always required for investment decisions, publication claims, and external communications.
+    sources:
+      - agentic-economic-research
+      - barrios-skills
+
+  - id: drift-control
+    failure: drift
+    definition: The same task changes after a model, tool, package, data source, or prompt update.
+    prevention:
+      - pin versions where practical
+      - archive prompts, inputs, code, outputs, and model/tool metadata
+      - maintain a small golden test set
+    detection:
+      - rerun golden tests after updates
+      - compare output diffs and key metrics
+      - review source and package changes
+    response: Mark affected results stale, identify the changed component, and rerun or revalidate.
+    human_gate: Required before promoting a changed workflow into adopted status.
+    sources:
+      - agentic-economic-research
+      - tidy-finance
+      - barrios-skills
