@@ -1,0 +1,39 @@
+practices:
+  - id: plan-review-execute-verify
+    name: Plan, review, execute, verify
+    status: adopted
+    sources:
+      - adrienmatray-ai-guide
+      - barrios-skills
+      - agentic-economic-research
+    scope: all research tasks
+    validation: Review the plan, inspect the diff, rerun the result, and perform an independent check.
+
+  - id: source-registered-claims
+    name: Register sources before interpreting claims
+    status: adopted
+    sources:
+      - agentic-economic-research
+      - adrienmatray-ai-guide
+      - barrios-skills
+    scope: all material facts, numbers, and citations
+    validation: Every material claim has a source ID and locator.
+
+  - id: attrition-at-every-filter
+    name: Report row counts and attrition at every sample change
+    status: adopted
+    sources:
+      - barrios-skills
+    scope: empirical data construction
+    validation: A clean run prints observations before and after every filter and join.
+
+  - id: reproducible-python-analysis
+    name: Use self-contained Python analysis units with reproducible outputs
+    status: candidate
+    sources:
+      - eap-py
+      - tidy-finance
+      - barrios-skills
+    scope: empirical asset-pricing and finance analysis
+    validation: Render and rerun one small example from a clean environment.
+    limitations: Reproducibility does not guarantee valid identification or correct economic interpretation.
