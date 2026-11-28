@@ -1,0 +1,22 @@
+mcps:
+  - id: wrds-mcp
+    role: Live WRDS access
+    source: https://johnmbarrios.com/barrios-skills/index.html
+    credentials: External environment only; never store in prompts or logs
+    status: candidate
+
+  - id: sec-edgar-mcp
+    role: SEC filings and XBRL facts
+    source: https://johnmbarrios.com/barrios-skills/index.html
+    credentials: External environment only
+    status: candidate
+
+  - id: open-econ-data
+    role: FRED, World Bank, IMF and macro data
+    source: https://johnmbarrios.com/barrios-skills/index.html
+    credentials: External environment only
+    status: candidate
+
+  - id: rule
+    role: MCP connections are optional; reproducible files on disk remain the source of truth
+    status: adopted
