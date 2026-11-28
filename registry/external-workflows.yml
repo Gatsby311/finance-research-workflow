@@ -1,0 +1,84 @@
+external_workflows:
+  - id: wrds-toolkit
+    name: Claude Code WRDS Toolkit
+    url: https://github.com/piotrek-orlowski/claude-wrds-public
+    category: data-access
+    priority: adopt-first
+    reusable_patterns:
+      - domain-specific schema skills
+      - identifier and linking discipline
+      - dated catalog snapshots
+      - small validated pilot before scaling
+      - provenance saved with every extraction
+    status: candidate
+
+  - id: wrds-toolkit-extended
+    name: Claude Code WRDS Toolkit extended fork
+    url: https://github.com/lsy617004926/claude-wrds-public
+    category: data-access
+    priority: compare-with-upstream
+    reusable_patterns:
+      - extended WRDS research workflow
+      - project-level routing and research memory
+    status: candidate
+    caution: Compare against the upstream toolkit before adopting overlapping files.
+
+  - id: ai-asset-pricing
+    name: Claude Code skills for asset pricing
+    url: https://github.com/Alexander-M-Dickerson/ai-asset-pricing
+    category: asset-pricing
+    priority: adopt-after-pilot
+    reusable_patterns:
+      - factor construction
+      - signal evaluation
+      - portfolio formation
+      - backtest and robustness workflow
+    status: candidate
+
+  - id: idea-evaluation-pipeline
+    name: Research Idea Evaluation Pipeline
+    url: https://github.com/alejandroll10/idea-evaluation-pipeline
+    category: research-design
+    priority: adopt-after-pilot
+    reusable_patterns:
+      - novelty screen
+      - data feasibility screen
+      - mechanism and contribution review
+      - go-revise-stop decision gate
+    status: candidate
+
+  - id: clo-author
+    name: Clo-Author
+    url: https://github.com/hugosantanna/clo-author
+    category: orchestration-and-quality
+    priority: adapt-patterns
+    reusable_patterns:
+      - worker and critic separation
+      - adversarial review
+      - checkpoints and project dashboard
+      - quality gates before commit or submission
+    status: candidate
+    caution: Adapt the concepts; do not copy Claude-specific configuration blindly.
+
+  - id: claude-code-my-workflow
+    name: Claude Code My Workflow
+    url: https://github.com/pedrohcgs/claude-code-my-workflow
+    category: orchestration-and-quality
+    priority: adapt-patterns
+    reusable_patterns:
+      - task routing
+      - contractor-style requirements specification
+      - specialized reviewers
+      - adversarial QA loops
+    status: candidate
+
+  - id: corbis-literature-starter-kit
+    name: Corbis Literature Starter Kit
+    url: https://github.com/Agentic-Assets/corbis-literature-starter-kit
+    category: literature
+    priority: adopt-after-pilot
+    reusable_patterns:
+      - literature ingestion
+      - PDF and citation handling
+      - research memory
+    status: candidate
