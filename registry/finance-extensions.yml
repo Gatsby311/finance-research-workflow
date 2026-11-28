@@ -1,0 +1,48 @@
+# Finance extensions
+
+barrios_humanizers:
+  - id: econ-humanizer
+    category: writing-and-review
+    source: https://github.com/Barrios88/barrios-skills/tree/main/skills/writing-and-review/econ-humanizer
+    role: Remove AI-like patterns from economics, finance, and accounting prose
+    status: candidate
+    use_with:
+      - econ-write
+      - econ-writing-plus
+
+  - id: econ-humanizer-plus
+    category: writing-and-review
+    source: https://github.com/Barrios88/barrios-skills/tree/main/skills/writing-and-review/econ-humanizer-plus
+    role: Stronger and more specific rules for removing AI tells
+    status: candidate
+    use_with:
+      - econ-humanizer
+      - econ-write
+
+yfinance:
+  id: yfinance
+  type: skill
+  source: https://skillsmp.com/creators/hkuds/vibe-trading/agent-src-skills-yfinance
+  upstream_repository: https://github.com/HKUDS/Vibe-Trading
+  install_reference: npx skills add https://github.com/HKUDS/Vibe-Trading --skill yfinance
+  role: Free Yahoo Finance access for US, Hong Kong, and Canadian stocks, ETFs, indices, FX, options, and selected company data
+  status: candidate
+  recommended_for:
+    - exploratory market data
+    - small reproducible examples
+    - current price and corporate-action checks
+    - prototyping before licensed data access
+  not_a_replacement_for:
+    - WRDS Compustat and CRSP panels
+    - WRDS TRACE or TAQ research datasets
+    - stable academic identifiers and licensed historical data
+  verification_requirements:
+    - record retrieval date and ticker mapping
+    - save raw responses or derived files
+    - document adjustment settings and timezone
+    - batch requests and record rate-limit failures
+    - compare key values with an independent source before publication
+  limitations:
+    - Yahoo public data may be rate-limited or revised
+    - coverage and definitions are less controlled than licensed research databases
+    - financial statement and fundamentals coverage may be incomplete
