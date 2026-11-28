@@ -1,0 +1,35 @@
+sources:
+  - id: agentic-economic-research
+    title: Agentic AI for Economic Research
+    url: https://github.com/MarcoLeMoglie/Agentic_Economic_Research
+    type: course-repository
+    role: agent-memory-control
+    status: adopted
+
+  - id: adrienmatray-ai-guide
+    title: AI Guide for Economists
+    url: https://adrienmatray-ai.com/
+    type: workflow-guide
+    role: agent-collaboration
+    status: adopted
+
+  - id: barrios-skills
+    title: Skills and MCP servers for empirical research
+    url: https://johnmbarrios.com/barrios-skills/index.html
+    type: skills-and-mcp
+    role: empirical-research-pipeline
+    status: adopted
+
+  - id: tidy-finance
+    title: Tidy Finance
+    url: https://www.tidy-finance.org/
+    type: methods-and-code
+    role: reproducible-finance
+    status: adopted
+
+  - id: eap-py
+    title: Empirical Asset Pricing: A Python Reader's Companion
+    url: https://iangow.github.io/eap_py/
+    type: methods-and-code
+    role: python-asset-pricing
+    status: candidate
