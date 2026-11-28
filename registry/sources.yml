@@ -33,3 +33,31 @@ sources:
     type: methods-and-code
     role: python-asset-pricing
     status: candidate
+
+  - id: ape-methodology
+    title: Project APE Methodology
+    url: https://ape.socialcatalystlab.org/methodology
+    type: primary-methodology
+    role: autonomous-research-and-reliability
+    status: adopted
+
+  - id: ape-papers
+    title: Project APE research materials
+    url: https://github.com/SocialCatalystLab/ape-papers
+    type: code-and-research-archive
+    role: reproducible-research-artifacts
+    status: adopted
+
+  - id: anthropic-agent-skills
+    title: Anthropic Agent Skills
+    url: https://github.com/anthropics/skills
+    type: skill-specification-and-examples
+    role: dynamic-skill-loading
+    status: adopted
+
+  - id: claude-code-ape-article
+    title: JPE副主编的AI论文工厂全流程拆解
+    url: https://mp.weixin.qq.com/s/Ommew4Lwoz1OrdhtGrRWuA
+    type: secondary-workflow-summary
+    role: project-bootstrap-and-agent-pipeline
+    status: conditional

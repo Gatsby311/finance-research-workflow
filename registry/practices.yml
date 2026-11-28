@@ -37,3 +37,51 @@ practices:
     scope: empirical asset-pricing and finance analysis
     validation: Render and rerun one small example from a clean environment.
     limitations: Reproducibility does not guarantee valid identification or correct economic interpretation.
+
+  - id: numbered-analysis-pipeline
+    name: Use numbered scripts with one responsibility per stage
+    status: adopted
+    sources:
+      - claude-code-ape-article
+      - ape-methodology
+      - barrios-skills
+    scope: empirical projects with multi-stage data and analysis
+    validation: A clean run can identify and execute each stage from its filename and saved artifacts.
+
+  - id: single-source-of-truth
+    name: Generate manuscript numbers from analysis outputs
+    status: adopted
+    sources:
+      - claude-code-ape-article
+      - ape-methodology
+    scope: tables, figures, and quantitative prose
+    validation: Change one upstream result and verify downstream output changes without hand editing.
+    limitations: Internal consistency does not prove causal validity.
+
+  - id: cred-reproduction-checks
+    name: Check prose, paper-code consistency, execution, and data integrity
+    status: adopted
+    sources:
+      - ape-methodology
+    scope: before release of a result or manuscript
+    validation: Run protocols/cred-reproduction-checks.md and record every finding.
+
+  - id: multi-agent-independent-review
+    name: Separate production from independent review
+    status: adopted
+    sources:
+      - claude-code-ape-article
+      - ape-methodology
+      - adrienmatray-ai-guide
+    scope: material analysis and manuscript release
+    validation: A fresh context or different model reviews the producer's code, outputs, and assumptions.
+    limitations: Model diversity reduces shared blind spots but does not replace human judgment.
+
+  - id: real-data-only
+    name: Require real, source-registered data for empirical claims
+    status: adopted
+    sources:
+      - ape-methodology
+      - claude-code-ape-article
+    scope: empirical analysis
+    validation: Every observation source, access date, transformation, and substitution decision is recorded.
