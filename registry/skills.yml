@@ -1,0 +1,24 @@
+skills:
+  - id: research-plan
+    trigger: A new research question or analysis task
+    inputs: Question, decision, data scope, constraints
+    output: Reviewed execution plan
+    quality_gate: No unbounded file changes or unstated key assumptions
+
+  - id: finance-data-audit
+    trigger: Data acquisition, cleaning, merging, or backtesting
+    inputs: Raw data, data dictionary, transformation script
+    output: Data quality report and attrition table
+    quality_gate: Keys, dates, units, missingness, duplicates, and sample changes are explicit
+
+  - id: source-verification
+    trigger: A new material claim, method, skill, or practice
+    inputs: Source URLs/files and extracted claims
+    output: Evidence ledger and adoption recommendation
+    quality_gate: Primary source plus independent corroboration
+
+  - id: independent-results-review
+    trigger: Before a result enters a memo, paper, or decision
+    inputs: Code, data description, output, assumptions
+    output: Cold review with findings and severity
+    quality_gate: Reviewer did not rely on the producer's conversational context
