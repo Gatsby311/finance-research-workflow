@@ -1,0 +1,45 @@
+source_routing:
+  - id: tidy-finance
+    title: Tidy Finance
+    url: https://www.tidy-finance.org/
+    priority: finance-workflows
+    use_for:
+      - reproducible Python/R finance workflows
+      - portfolio construction
+      - data wrangling
+
+  - id: far-book
+    title: Empirical Research in Accounting: Tools and Methods
+    url: https://iangow.github.io/far_book/
+    priority: accounting-methods
+    use_for:
+      - accounting variable construction
+      - empirical accounting design
+      - accounting data tools
+
+  - id: eap-py
+    title: Empirical Asset Pricing: A Python Reader's Companion
+    url: https://iangow.github.io/eap_py/
+    priority: python-asset-pricing
+    use_for:
+      - Python implementations
+      - returns and signals
+      - portfolio sorts
+
+  - id: open-asset-pricing
+    title: Open Source Asset Pricing
+    url: https://www.openassetpricing.com/
+    priority: asset-pricing-data
+    use_for:
+      - factor definitions
+      - anomaly and benchmark data
+      - asset-pricing validation
+
+  - id: open-bond-asset-pricing
+    title: Open Source Bond Asset Pricing
+    url: https://openbondassetpricing.com/
+    priority: fixed-income-asset-pricing
+    use_for:
+      - bond factors
+      - bond returns
+      - fixed-income portfolios
