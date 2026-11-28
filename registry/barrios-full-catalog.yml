@@ -1,0 +1,123 @@
+# Full Barrios Skills Catalog
+# Source of truth: https://github.com/Barrios88/barrios-skills
+# Catalog reviewed: 2026-11-28
+# This is an index, not a blind installation list.
+
+source:
+  repository: https://github.com/Barrios88/barrios-skills
+  website: https://johnmbarrios.com/barrios-skills/index.html
+  core_skill_count: 46
+  optional_skill_count: 24
+  adoption_policy: Keep the full catalog available; enable skills per project and verify before adoption.
+
+categories:
+  econometrics:
+    priority: core
+    skills:
+      - stata-regression
+      - stata-data-cleaning
+      - r-econometrics
+      - python-panel-data
+      - pyfixest
+      - wrds
+
+  data-and-visualization:
+    priority: core
+    skills:
+      - econ-visualization
+      - matplotlib
+      - seaborn
+      - plotly
+      - polars
+      - statsmodels
+      - scikit-learn
+      - statistical-analysis
+      - pymc-bayesian-modeling
+      - dask
+      - geopandas
+
+  research-tools:
+    priority: core
+    skills:
+      - api-data-fetcher
+      - citation-management
+      - datacommons-client
+      - exploratory-data-analysis
+      - lit-review-assistant
+      - literature-review
+      - openalex-api
+      - research-ideation
+      - research-lookup
+      - web-scrape
+      - paper-2-acfin-web
+      - sec-edgar
+      - financial-text-nlp
+
+  writing-and-review:
+    priority: core
+    skills:
+      - econ-write
+      - econ-slides
+      - econ-referee
+      - paper-pdf
+      - academic-paper-writer
+      - beamer-presentation
+      - econ-humanizer
+      - econ-humanizer-plus
+      - econ-writing-plus
+      - hypothesis-generation
+      - latex-econ-model
+      - latex-posters
+      - latex-tables
+      - scholar-evaluation
+      - scientific-critical-thinking
+      - venue-templates
+
+optional:
+  note: Barrios lists 24 additional document, career, and specialty tools under skills/optional/. Keep them discoverable through the upstream catalog rather than duplicating a stale list here.
+  index: https://github.com/Barrios88/barrios-skills/tree/main/skills/optional
+
+mcp:
+  - id: wrds-mcp
+    upstream: https://github.com/Barrios88/barrios-skills/tree/main/mcp/wrds-mcp
+    use_with:
+      - wrds
+    access: Requires WRDS account and credentials outside prompts/logs
+    priority: high-for-wrds-projects
+
+  - id: sec-edgar-mcp
+    setup: https://github.com/Barrios88/barrios-skills/blob/main/install/sec-edgar-mcp.md
+    use_with:
+      - sec-edgar
+      - financial-text-nlp
+    access: Public SEC data with compliant User-Agent and rate limits
+    priority: high-for-filing-projects
+
+  - id: open-econ-data
+    setup: https://github.com/Barrios88/barrios-skills/blob/main/install/openecon-data-mcp.md
+    use_with:
+      - api-data-fetcher
+    access: Hosted macro-data connection
+    priority: conditional
+
+  - id: fred-mcp
+    setup: https://github.com/Barrios88/barrios-skills/blob/main/install/external-mcps.md
+    use_with:
+      - api-data-fetcher
+    access: Public macro-data connection
+    priority: conditional
+
+  - id: stata-mcp
+    setup: https://github.com/Barrios88/barrios-skills/blob/main/install/external-mcps.md
+    use_with:
+      - stata-regression
+      - stata-data-cleaning
+    access: Local Stata installation
+    priority: conditional
+
+routing:
+  thinking: Use chat for conceptual questions.
+  editing: Use an editor for bounded file edits.
+  pipeline: Use an agent for multi-step reproducible workflows.
+  live-data: Add MCP only when a licensed or public remote system is required.
+  verification: Skills and MCPs never replace independent validation.
