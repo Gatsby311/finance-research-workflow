@@ -1,9 +1,12 @@
 mcps:
   - id: wrds-mcp
-    role: Live WRDS access
-    source: https://johnmbarrios.com/barrios-skills/index.html
-    credentials: External environment only; never store in prompts or logs
-    status: candidate
+    role: Optional live WRDS execution backend for the WRDS Toolkit
+    source: https://johnmbarrios.com/barrios-skills/wrds-mcp.html
+    credentials: Local runtime only; never store in prompts, logs, or git
+    status: workflow-only
+    boundary: Toolkit Skills plan and validate; MCP connects and executes
+    configuration: integrations/wrds/mcp/mcp.config.example.json
+    verification: Real connection testing is deferred until a project requires it
 
   - id: sec-edgar-mcp
     role: SEC filings and XBRL facts

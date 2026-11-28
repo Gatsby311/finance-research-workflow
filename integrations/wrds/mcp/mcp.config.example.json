@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "wrds": {
+      "command": "REPLACE_WITH_LOCAL_WRDS_MCP_COMMAND",
+      "args": [],
+      "env": {
+        "WRDS_PROFILE": "REPLACE_WITH_LOCAL_PROFILE_NAME"
+      }
+    }
+  }
+}
