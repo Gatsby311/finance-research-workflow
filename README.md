@@ -19,11 +19,14 @@ This repository turns research practices into a maintainable system of:
 - [Contributing and extension rules](CONTRIBUTING.md)
 - [Plan → review → execute → verify](protocols/plan-review-execute-verify.md)
 - [Source verification](protocols/source-verification.md)
+- [APE-style research cycle](protocols/ape-style-research-cycle.md)
+- [CRED-style reproduction checks](protocols/cred-reproduction-checks.md)
 - [Sources](registry/sources.yml)
 - [Practices](registry/practices.yml)
 - [Skills](registry/skills.yml)
 - [MCPs](registry/mcps.yml)
 - [eap_py integration example](examples/eap_py-integration.md)
+- [Research project template](templates/research-project/CLAUDE.md)
 
 ## Design principle
 

@@ -22,3 +22,21 @@ skills:
     inputs: Code, data description, output, assumptions
     output: Cold review with findings and severity
     quality_gate: Reviewer did not rely on the producer's conversational context
+
+  - id: project-bootstrap
+    trigger: A new empirical research project
+    inputs: Research question, data contract, methods, output requirements
+    output: Project structure, CLAUDE.md, and numbered pipeline
+    quality_gate: Raw-data boundary, observation grain, identifiers, seed, and human gates are explicit
+
+  - id: reproduction-audit
+    trigger: Before release or after a material revision
+    inputs: Code, data provenance, manuscript, tables, figures
+    output: CRED-style finding report and clean rerun result
+    quality_gate: PTI, PCI, EXE, and DAT checks are recorded
+
+  - id: multi-agent-review
+    trigger: A material result requires independent scrutiny
+    inputs: Producer artifacts and review questions
+    output: Separate data, methods, and paper review reports
+    quality_gate: Reviewer has fresh context and unresolved findings block release
