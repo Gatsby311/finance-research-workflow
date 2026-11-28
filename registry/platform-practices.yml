@@ -1,0 +1,26 @@
+# Platform practice
+
+platform_practices:
+  - id: mac-long-running-job
+    name: Keep long-running Mac jobs alive and observable
+    scope:
+      - WRDS pulls
+      - large data downloads
+      - MCP-connected jobs
+      - long rendering or backtesting
+    default:
+      - AC power
+      - lid open
+      - resumable command
+      - project log
+      - caffeinate for process-scoped sleep prevention
+    checks:
+      - pmset -g ps
+      - pmset -g custom
+      - pmset -g assertions
+    prohibited_default:
+      - do not run sudo power-management changes automatically
+      - do not assume tunnel presence prevents sleep
+      - do not restart a timed-out remote job without checking its job ID or log
+    status: adopted-with-conditions
+    source_note: User-provided operational experience, refined against local macOS pmset documentation.
