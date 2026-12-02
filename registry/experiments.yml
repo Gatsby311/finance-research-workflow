@@ -1,0 +1,5 @@
+experiments: []
+
+# Add one record per bounded research experiment.
+# Required fields: id, asset_class, signal_or_question, data_source,
+# sample_period, method, status, owner, review_required.
