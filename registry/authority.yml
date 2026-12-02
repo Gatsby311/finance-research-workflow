@@ -1,0 +1,22 @@
+authority:
+  - action: search_registered_sources
+    agent_level: automatic
+    human_approval: false
+  - action: draft_code
+    agent_level: automatic
+    human_approval: false
+  - action: run_bounded_pilot
+    agent_level: automatic
+    human_approval: false
+  - action: access_restricted_or_paid_data
+    agent_level: conditional
+    human_approval: true
+  - action: choose_identification_strategy
+    agent_level: advisory_only
+    human_approval: true
+  - action: change_sample_definition
+    agent_level: propose_only
+    human_approval: true
+  - action: release_paper_or_investment_conclusion
+    agent_level: prohibited
+    human_approval: true
